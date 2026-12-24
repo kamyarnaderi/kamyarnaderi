@@ -2,7 +2,7 @@
 
 [فارسی](https://github.com/kamyarnaderi/kamyarnaderi/blob/main/README.fa.md)
 
-I build open-source tools for **Frappe and ERPNext** and interactive experiments for learning **medical imaging**. I document my work in English and Persian.
+I started my career in **2016**. Today I build open-source tools for **Frappe and ERPNext** that help teams review invoices and route service requests. I also design interactive **medical imaging** experiments and document my work in English and Persian.
 
 I like problems that hide in plain sight. Two hours at €50 and one hour at €100 produce the same invoice total. Should the original approval still count? That question led me to build [Invoice Review](https://github.com/kamyarnaderi/erpnext-invoice-review).
 
